@@ -12,3 +12,4 @@ Useful Features:
 5. Automatically add a box for entering additional IDs in Requirements 
 6. A more compact interface 
 7. Think about a more user-friendly tool for assigning points
+8. Show requirements only when you hover the mouse over the picture or something like that
