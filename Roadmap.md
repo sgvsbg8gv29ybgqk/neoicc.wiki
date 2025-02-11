@@ -9,3 +9,5 @@ Useful Features:
 3. Automatic publication
 4. Customization of displayed functions
 5. Automatically add a box for entering additional IDs in Requirements 
+6. A more compact interface 
+7. Think about a more user-friendly tool for assigning points
